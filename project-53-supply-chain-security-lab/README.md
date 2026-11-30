@@ -95,3 +95,4 @@ rm -f sbom.spdx.json cosign.key cosign.pub
 - Push the image to GHCR.
 - Sign the GHCR image with keyless Cosign.
 
+
