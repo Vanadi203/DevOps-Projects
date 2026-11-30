@@ -94,3 +94,5 @@ rm -f sbom.spdx.json cosign.key cosign.pub
 - Add `.trivyignore` with a documented exception.
 - Push the image to GHCR.
 - Sign the GHCR image with keyless Cosign.
+
+
