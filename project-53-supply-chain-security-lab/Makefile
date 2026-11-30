@@ -21,7 +21,7 @@ up:
 	@command -v docker >/dev/null || (echo 'Docker is required for make up' >&2; exit 1)
 	docker build -t $(IMAGE) app
 	docker rm -f $(CONTAINER) >/dev/null 2>&1 || true
-	docker run -d --name $(CONTAINER) -p 8080:8080 $(IMAGE)
+	docker run -d --name $(CONTAINER) -p 8080:3000 $(IMAGE)
 
 logs:
 	@command -v docker >/dev/null || (echo 'Docker is required for make logs' >&2; exit 1)
